@@ -1,0 +1,7 @@
+{
+ "name": "aegis-builds-public",
+ "compatibility_date": "2026-11-01",
+ "assets": {
+  "directory": "./src"
+ }
+}
